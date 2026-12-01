@@ -1,4 +1,4 @@
-# Task 3: Job Board Platform
+# # Task 4: Job Board Platform (folder: task3_job_board)
 
 A REST API built with Django and Django REST Framework. Employers post jobs, and job seekers search for jobs and apply. Employers can see the applications they received.
 
